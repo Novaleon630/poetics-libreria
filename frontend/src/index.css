@@ -1,0 +1,78 @@
+/* Animación de entrada desde abajo */
+@keyframes subirAparecer {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Animación de entrada desde la izquierda */
+@keyframes aparecerIzquierda {
+    from {
+        opacity: 0;
+        transform: translateX(-30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* Clases reutilizables para aplicar animaciones */
+.animar-subir {
+    animation: subirAparecer 0.7s ease forwards;
+}
+
+.animar-izquierda {
+    animation: aparecerIzquierda 0.7s ease forwards;
+}
+
+/* Retraso escalonado para que los elementos aparezcan uno a uno */
+.retraso-1 {
+    animation-delay: 0.1s;
+    opacity: 0;
+}
+
+.retraso-2 {
+    animation-delay: 0.3s;
+    opacity: 0;
+}
+
+.retraso-3 {
+    animation-delay: 0.5s;
+    opacity: 0;
+}
+
+.retraso-4 {
+    animation-delay: 0.7s;
+    opacity: 0;
+}
+
+/* Efecto hover en las cards de productos */
+.card-producto {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+.card-producto:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15) !important;
+}
+
+/* Botón con efecto de brillo al pasar el mouse */
+.btn-poetics {
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.btn-poetics:hover {
+    transform: scale(1.05);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+}
